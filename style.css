@@ -850,3 +850,47 @@ body{
   transform: translateY(0);
   filter: blur(0);
 }
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(500px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    display:flex;
+    flex-direction:column;
+    background:#161616;
+    border-radius:25px;
+    overflow:hidden;
+    border:1px solid rgba(255,215,0,.15);
+}
+
+.project-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+}
+
+.project-content{
+    padding:25px;
+}
+
+.project-content h3{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.project-content p{
+    color:#ccc;
+    margin-bottom:20px;
+}
+
+.project-btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#b0002f;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+}
